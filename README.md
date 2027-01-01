@@ -1,9 +1,9 @@
-# 파일 정리 (file-sorter) 설치 안내 (v0.10.4)
+# 파일 정리 (file-sorter) 설치 안내 (v0.10.5)
 
 Windows PC에서 문서·사진·코드 폴더를 정리하는 프로그램입니다. 이 저장소에는 설치 파일과 안내만 있습니다.
 **이 설치 파일은 코드 서명이 되어 있지 않습니다.** 그래서 처음 실행할 때 Windows가 경고 창을 띄울 수 있습니다. 아래 순서대로 하면 됩니다.
 
-- **설치 파일 받기:** https://github.com/moyuchan84/file-sorter-releases/releases/download/v0.10.4/file-sorter_0.10.4_x64-setup.exe
+- **설치 파일 받기:** https://github.com/moyuchan84/file-sorter-releases/releases/download/v0.10.5/file-sorter_0.10.5_x64-setup.exe
 - 모든 버전: https://github.com/moyuchan84/file-sorter-releases/releases
 
 ## 1. 설치 전에
@@ -12,11 +12,11 @@ Windows PC에서 문서·사진·코드 폴더를 정리하는 프로그램입�
 - 파일이 맞는지 확인하려면(권장) PowerShell에서 아래를 실행해 나온 값이 맞는지 보세요.
 
 ```powershell
-Get-FileHash "받은경로\file-sorter_0.10.4_x64-setup.exe" -Algorithm SHA256
+Get-FileHash "받은경로\file-sorter_0.10.5_x64-setup.exe" -Algorithm SHA256
 ```
 
 ```
-3cbc5a13be1045549339caf8c90f09a0e0cd3caa6bf672d975b3043aba1a1cb6
+b7fbc7ce732c1244cc06eaadc454a1872f37cf71dd3fe9276939ac77903d80e6
 ```
 
 값이 다르면 설치하지 말고 다시 받아 주세요.
@@ -45,7 +45,7 @@ Get-FileHash "받은경로\file-sorter_0.10.4_x64-setup.exe" -Algorithm SHA256
 
 ### 자세한 화면
 1. 쉬운 화면을 쓰던 중이면 메뉴의 "자세한 화면으로 보기"를 누릅니다.
-2. 하고 싶은 일을 고르고 정리할 폴더(예: D:\문서)를 고릅니다.
+2. 하고 싶은 일을 고르고 정리할 폴더(예: D:\문서)를 고릅니다. 사진과 문서가 섞여 있으면 **"폴더 정리"**를 고르세요. 사진은 날짜별로, 문서는 용도별로 한 번에 나눕니다.
 3. 먼저 **읽기만 하는 스캔**을 합니다. 이때는 파일이 하나도 바뀌지 않습니다.
 4. "실행 전 확인" 화면에서 무엇이 어디로 가는지 보고, 마음에 들면 시작합니다.
 
