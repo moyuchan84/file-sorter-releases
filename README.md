@@ -1,9 +1,9 @@
-# 파일 정리 (file-sorter) 설치 안내 (v0.10.3)
+# 파일 정리 (file-sorter) 설치 안내 (v0.10.4)
 
 Windows PC에서 문서·사진·코드 폴더를 정리하는 프로그램입니다. 이 저장소에는 설치 파일과 안내만 있습니다.
 **이 설치 파일은 코드 서명이 되어 있지 않습니다.** 그래서 처음 실행할 때 Windows가 경고 창을 띄울 수 있습니다. 아래 순서대로 하면 됩니다.
 
-- **설치 파일 받기:** https://github.com/moyuchan84/file-sorter-releases/releases/download/v0.10.3/file-sorter_0.10.3_x64-setup.exe
+- **설치 파일 받기:** https://github.com/moyuchan84/file-sorter-releases/releases/download/v0.10.4/file-sorter_0.10.4_x64-setup.exe
 - 모든 버전: https://github.com/moyuchan84/file-sorter-releases/releases
 
 ## 1. 설치 전에
@@ -12,11 +12,11 @@ Windows PC에서 문서·사진·코드 폴더를 정리하는 프로그램입�
 - 파일이 맞는지 확인하려면(권장) PowerShell에서 아래를 실행해 나온 값이 맞는지 보세요.
 
 ```powershell
-Get-FileHash "받은경로\file-sorter_0.10.3_x64-setup.exe" -Algorithm SHA256
+Get-FileHash "받은경로\file-sorter_0.10.4_x64-setup.exe" -Algorithm SHA256
 ```
 
 ```
-6f6bce6cb6cc4ed976d8650e647f9895ad7cf6de312b58a7d0476026146df4a6
+3cbc5a13be1045549339caf8c90f09a0e0cd3caa6bf672d975b3043aba1a1cb6
 ```
 
 값이 다르면 설치하지 말고 다시 받아 주세요.
